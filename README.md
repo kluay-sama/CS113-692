@@ -27,3 +27,16 @@ int + a-z; == 0 (if inside must  ระบุว่าเท่าไหร่ 
 c not have string have only char
 
 how to push code to github
+
+## WEEK 2
+
+atoi == to integer
+atof == to double
+atoll == long long
+if want to use stoi/atof/atoll must include stdlib first
+char .....[x] is to จองช่อง for output/the answer to work with
+.2f 02d == formatting the output
+you have to define type of the expression before writing the code
+'' for single str and "" for word 
+char keep ASCII
+getchar() doesn't use char...[] 
